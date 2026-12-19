@@ -1,0 +1,31 @@
+Anubis 0.9.9.1 client modules
+Original author: 4ldenz
+Upstream: https://github.com/4ldenz/Anubis-client
+Declared upstream license: GPL-3.0-only
+License text: licenses/GPL-3.0-only.txt
+
+The classes under com.lovorlop.clients and com.lovorlop.mixin.clients
+include modified ports of the user-provided Anubis sources. Integration,
+mapping, lifecycle, rendering and menu adaptations were made on 2026-10-17.
+Retain this notice and the included license when redistributing these parts.
+The matching source archive is produced by the project's sourcesJar task.
+
+Community UI navigation icons
+Selected navigation icons are adapted from the user-provided reference client assets.
+Lucide/Feather attribution and permission: licenses/lucide-LICENSE.txt
+The bundled community-ui.ttf is the reference client's Product Sans Medium font.
+The community.png GUI font atlas and community-metrics.json advances are derived
+from the supplied reference client's corzfont MSDF assets. The export script
+rasterizes those outlines; bundled Unicode fonts provide Vietnamese fallback.
+
+
+The BLD-01 builder skin is from the user-provided reference client.
+Bots column proportions and HUD arrangement follow its BotTgt, ConstAmountUtils
+and ShowHUD source; functional controls use the LovOrLop AutoBuild engine.
+
+Menu typography: Be Vietnam Pro Regular and Bold from Google Fonts (SIL Open Font License 1.1).
+License and copyright notice: licenses/BeVietnamPro-OFL.txt
+
+Active menu and HUD typography: Montserrat Bold (700) and Black (900), static instances
+from Google Fonts, SIL Open Font License 1.1. License: licenses/Montserrat-OFL.txt
+Source: https://github.com/google/fonts/tree/main/ofl/montserrat

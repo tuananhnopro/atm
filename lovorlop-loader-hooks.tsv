@@ -1,0 +1,96 @@
+v	net/minecraft/class_329	method_1753	(Lnet/minecraft/class_332;Lnet/minecraft/class_9779;)V	TAIL	schematic_builder/debug_hud		-1	0	false
+v	net/minecraft/class_757	method_3192	(Lnet/minecraft/class_9779;Z)V	CALL_REPLACE	schematic_builder/hide_screen_call	net/minecraft/class_437#method_47413#(Lnet/minecraft/class_332;IIF)V	-1	0	true
+v	net/minecraft/class_437	method_47413	(Lnet/minecraft/class_332;IIF)V	GUARD	schematic_builder/hide_screen		-1	0	false
+v	net/minecraft/class_465	method_25394	(Lnet/minecraft/class_332;IIF)V	GUARD	schematic_builder/hide_screen		-1	0	false
+v	net/minecraft/class_465	method_2380	(Lnet/minecraft/class_332;II)V	GUARD	schematic_builder/hide_screen		-1	0	false
+v	net/minecraft/class_476	method_2389	(Lnet/minecraft/class_332;FII)V	GUARD	schematic_builder/hide_screen		-1	0	false
+v	net/minecraft/class_490	method_25394	(Lnet/minecraft/class_332;IIF)V	GUARD	schematic_builder/hide_screen		-1	0	false
+v	net/minecraft/class_490	method_2389	(Lnet/minecraft/class_332;FII)V	GUARD	schematic_builder/hide_screen		-1	0	false
+v	net/minecraft/class_8898	method_2389	(Lnet/minecraft/class_332;FII)V	GUARD	schematic_builder/hide_screen		-1	0	false
+v	net/minecraft/class_310	method_1507	(Lnet/minecraft/class_437;)V	TAIL	schematic_builder/always/screen_ready		-1	0	false
+v	net/minecraft/class_312	method_55793	()V	HEAD	schematic_builder/always/menu_mouse		-1	0	false
+v	net/minecraft/class_312	method_1606	(D)V	CALL_REPLACE	schematic_builder/hidden_look	net/minecraft/class_746#method_5872#(DD)V	-1	0	true
+v	net/minecraft/class_1297	method_5872	(DD)V	GUARD	schematic_builder/hidden_turn		-1	0	false
+v	net/minecraft/class_310	method_1574	()V	HEAD	schematic_builder/always/mining_tick		-1	0	false
+v	net/minecraft/class_310	method_1574	()V	FIELD_REPLACE	schematic_builder/background_screen	net/minecraft/class_310#field_1755#Lnet/minecraft/class_437;	-1	0	false
+v	net/minecraft/class_310	method_1508	()V	FIELD_REPLACE	schematic_builder/background_screen	net/minecraft/class_310#field_1755#Lnet/minecraft/class_437;	-1	0	false
+v	net/minecraft/class_310	method_1508	()V	CALL_REPLACE	schematic_builder/background_mining	net/minecraft/class_312#method_1613#()Z	-1	0	false
+v	net/minecraft/class_310	method_1493	()Z	RETURN_IF	schematic_builder/background_pause		-1	0	false
+v	net/minecraft/class_310	method_1523	(Z)V	CALL_REPLACE	schematic_builder/background_pause_call	net/minecraft/class_437#method_25421#()Z	-1	0	false
+v	net/minecraft/class_312	method_1612	()V	GUARD	schematic_builder/background_capture		-1	0	false
+v	net/minecraft/class_761	method_72916	(Lnet/minecraft/class_4587;Lnet/minecraft/class_11658;Lnet/minecraft/class_11659;)V	TAIL	schematic_builder/debug_render		-1	0	false
+v	net/minecraft/class_304	method_1434	()Z	RETURN_IF	schematic_builder/key		-1	0	false
+v	net/minecraft/class_304	method_1436	()Z	RETURN_IF	schematic_builder/click		-1	0	false
+v	net/minecraft/class_310	method_1508	()V	HEAD	schematic_builder/input_begin		-1	0	false
+v	net/minecraft/class_310	method_1508	()V	TAIL	schematic_builder/input_end		-1	0	false
+v	net/minecraft/class_310	method_1583	()V	TAIL	schematic_builder/used		-1	0	false
+v	net/minecraft/class_636	method_2919	(Lnet/minecraft/class_1657;Lnet/minecraft/class_1268;)Lnet/minecraft/class_1269;	TAIL	schematic_builder/item_used		-1	0	false
+v	net/minecraft/class_746	method_3136	()V	HEAD	schematic_builder/position_begin		-1	0	false
+v	net/minecraft/class_746	method_3136	()V	TAIL	schematic_builder/position		-1	0	false
+v	net/minecraft/class_746	method_5773	()V	HEAD	schematic_builder/supply_begin		-1	0	false
+v	net/minecraft/class_746	method_5773	()V	TAIL	schematic_builder/supply_end		-1	0	false
+v	net/minecraft/class_1297	method_5872	(DD)V	HEAD	schematic_builder/manual_look		-1	0	false
+v	net/minecraft/class_309	method_1466	(JILnet/minecraft/class_11908;)V	HEAD	schematic_builder/physical_key		-1	0	false
+v	net/minecraft/class_312	method_1601	(JLnet/minecraft/class_11910;I)V	HEAD	schematic_builder/physical_button		-1	0	false
+v	net/minecraft/class_312	method_1598	(JDD)V	HEAD	schematic_builder/physical_scroll		-1	0	false
+v	net/minecraft/class_757	method_3192	(Lnet/minecraft/class_9779;Z)V	HEAD	schematic_builder/frame		-1	0	false
+v	net/minecraft/class_310	method_1507	(Lnet/minecraft/class_437;)V	HEAD	schematic_builder/screen		-1	0	false
+v	net/minecraft/class_1041	method_4494	(JZ)V	HEAD	schematic_builder/focus		-1	0	false
+v	net/minecraft/class_634	method_21707	*	TAIL	schematic_builder/ack		-1	0	false
+v	net/minecraft/class_634	method_11157	(Lnet/minecraft/class_2708;)V	TAIL	schematic_builder/lagback		-1	0	false
+v	net/minecraft/class_634	method_11136	*	TAIL	schematic_builder/block		-1	0	false
+v	net/minecraft/class_634	method_11153	*	TAIL	schematic_builder/supply_content		-1	0	false
+v	net/minecraft/class_634	method_11131	(Lnet/minecraft/class_2651;)V	TAIL	schematic_builder/crafter_data		-1	0	false
+v	net/minecraft/class_634	method_11109	*	TAIL	schematic_builder/supply_slot		-1	0	false
+v	net/minecraft/class_634	method_61188	*	TAIL	schematic_builder/supply_inventory		-1	0	false
+v	net/minecraft/class_634	method_61187	*	TAIL	schematic_builder/supply_cursor		-1	0	false
+v	net/minecraft/class_634	method_43596	*	TAIL	schematic_builder/home_message		-1	0	false
+v	net/minecraft/class_634	method_11100	*	TAIL	schematic_builder/section		-1	0	false
+s	net/minecraft/class_329	method_1753	(Lnet/minecraft/class_332;Lnet/minecraft/class_9779;)V	TAIL	schematic_builder/debug_hud		-1	0	false
+s	net/minecraft/class_757	method_3192	(Lnet/minecraft/class_9779;Z)V	CALL_REPLACE	schematic_builder/hide_screen_call	net/minecraft/class_437#method_47413#(Lnet/minecraft/class_332;IIF)V	-1	0	true
+s	net/minecraft/class_437	method_47413	(Lnet/minecraft/class_332;IIF)V	GUARD	schematic_builder/hide_screen		-1	0	false
+s	net/minecraft/class_465	method_25394	(Lnet/minecraft/class_332;IIF)V	GUARD	schematic_builder/hide_screen		-1	0	false
+s	net/minecraft/class_465	method_2380	(Lnet/minecraft/class_332;II)V	GUARD	schematic_builder/hide_screen		-1	0	false
+s	net/minecraft/class_476	method_2389	(Lnet/minecraft/class_332;FII)V	GUARD	schematic_builder/hide_screen		-1	0	false
+s	net/minecraft/class_490	method_25394	(Lnet/minecraft/class_332;IIF)V	GUARD	schematic_builder/hide_screen		-1	0	false
+s	net/minecraft/class_490	method_2389	(Lnet/minecraft/class_332;FII)V	GUARD	schematic_builder/hide_screen		-1	0	false
+s	net/minecraft/class_8898	method_2389	(Lnet/minecraft/class_332;FII)V	GUARD	schematic_builder/hide_screen		-1	0	false
+s	net/minecraft/class_310	method_1507	(Lnet/minecraft/class_437;)V	TAIL	schematic_builder/always/screen_ready		-1	0	false
+s	net/minecraft/class_312	method_55793	()V	HEAD	schematic_builder/always/menu_mouse		-1	0	false
+s	net/minecraft/class_312	method_1606	(D)V	CALL_REPLACE	schematic_builder/hidden_look	net/minecraft/class_746#method_5872#(DD)V	-1	0	true
+s	net/minecraft/class_1297	method_5872	(DD)V	GUARD	schematic_builder/hidden_turn		-1	0	false
+s	net/minecraft/class_310	method_1574	()V	HEAD	schematic_builder/always/mining_tick		-1	0	false
+s	net/minecraft/class_310	method_1574	()V	FIELD_REPLACE	schematic_builder/background_screen	net/minecraft/class_310#field_1755#Lnet/minecraft/class_437;	-1	0	false
+s	net/minecraft/class_310	method_1508	()V	FIELD_REPLACE	schematic_builder/background_screen	net/minecraft/class_310#field_1755#Lnet/minecraft/class_437;	-1	0	false
+s	net/minecraft/class_310	method_1508	()V	CALL_REPLACE	schematic_builder/background_mining	net/minecraft/class_312#method_1613#()Z	-1	0	false
+s	net/minecraft/class_310	method_1493	()Z	RETURN_IF	schematic_builder/background_pause		-1	0	false
+s	net/minecraft/class_310	method_1523	(Z)V	CALL_REPLACE	schematic_builder/background_pause_call	net/minecraft/class_437#method_25421#()Z	-1	0	false
+s	net/minecraft/class_312	method_1612	()V	GUARD	schematic_builder/background_capture		-1	0	false
+s	net/minecraft/class_761	method_72916	(Lnet/minecraft/class_4587;Lnet/minecraft/class_11658;Lnet/minecraft/class_11659;)V	TAIL	schematic_builder/debug_render		-1	0	false
+s	net/minecraft/class_304	method_1434	()Z	RETURN_IF	schematic_builder/key		-1	0	false
+s	net/minecraft/class_304	method_1436	()Z	RETURN_IF	schematic_builder/click		-1	0	false
+s	net/minecraft/class_310	method_1508	()V	HEAD	schematic_builder/input_begin		-1	0	false
+s	net/minecraft/class_310	method_1508	()V	TAIL	schematic_builder/input_end		-1	0	false
+s	net/minecraft/class_310	method_1583	()V	TAIL	schematic_builder/used		-1	0	false
+s	net/minecraft/class_636	method_2919	(Lnet/minecraft/class_1657;Lnet/minecraft/class_1268;)Lnet/minecraft/class_1269;	TAIL	schematic_builder/item_used		-1	0	false
+s	net/minecraft/class_746	method_3136	()V	HEAD	schematic_builder/position_begin		-1	0	false
+s	net/minecraft/class_746	method_3136	()V	TAIL	schematic_builder/position		-1	0	false
+s	net/minecraft/class_746	method_5773	()V	HEAD	schematic_builder/supply_begin		-1	0	false
+s	net/minecraft/class_746	method_5773	()V	TAIL	schematic_builder/supply_end		-1	0	false
+s	net/minecraft/class_1297	method_5872	(DD)V	HEAD	schematic_builder/manual_look		-1	0	false
+s	net/minecraft/class_309	method_1466	(JILnet/minecraft/class_11908;)V	HEAD	schematic_builder/physical_key		-1	0	false
+s	net/minecraft/class_312	method_1601	(JLnet/minecraft/class_11910;I)V	HEAD	schematic_builder/physical_button		-1	0	false
+s	net/minecraft/class_312	method_1598	(JDD)V	HEAD	schematic_builder/physical_scroll		-1	0	false
+s	net/minecraft/class_757	method_3192	(Lnet/minecraft/class_9779;Z)V	HEAD	schematic_builder/frame		-1	0	false
+s	net/minecraft/class_310	method_1507	(Lnet/minecraft/class_437;)V	HEAD	schematic_builder/screen		-1	0	false
+s	net/minecraft/class_1041	method_4494	(JZ)V	HEAD	schematic_builder/focus		-1	0	false
+s	net/minecraft/class_634	method_21707	*	TAIL	schematic_builder/ack		-1	0	false
+s	net/minecraft/class_634	method_11157	(Lnet/minecraft/class_2708;)V	TAIL	schematic_builder/lagback		-1	0	false
+s	net/minecraft/class_634	method_11136	*	TAIL	schematic_builder/block		-1	0	false
+s	net/minecraft/class_634	method_11153	*	TAIL	schematic_builder/supply_content		-1	0	false
+s	net/minecraft/class_634	method_11131	(Lnet/minecraft/class_2651;)V	TAIL	schematic_builder/crafter_data		-1	0	false
+s	net/minecraft/class_634	method_11109	*	TAIL	schematic_builder/supply_slot		-1	0	false
+s	net/minecraft/class_634	method_61188	*	TAIL	schematic_builder/supply_inventory		-1	0	false
+s	net/minecraft/class_634	method_61187	*	TAIL	schematic_builder/supply_cursor		-1	0	false
+s	net/minecraft/class_634	method_43596	*	TAIL	schematic_builder/home_message		-1	0	false
+s	net/minecraft/class_634	method_11100	*	TAIL	schematic_builder/section		-1	0	false
